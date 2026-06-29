@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb024/tls/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三統術詳說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb024.xml
+hash: sha256:db8530c76f85ad387f351c8e65060d0b57ec35849b20a1ab4f8023320992ccee

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb024/tls/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二統二千三百六十三萬九千四十而復于太極上元七百八十七萬九千六百八十歲為五千一百二十統以一元三統除之不盡乃以三乘之得二千三百六十三萬九千零四十歲以元法四千六百一十七歲除之得五千一百二十元而五星與元法齊同矣
+  hash: sha256:a308bd781fc8b6960e66e8eef8923b2290345db3e86b8354675fc53c5fd99b3b
+metadata:
+  title: 三統術詳說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb024.xml
+hash: sha256:ba32e26186b3611d9cd8ab33b934dda710b4a3bec747faf3d501f29c78494455
